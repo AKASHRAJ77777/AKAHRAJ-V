@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f9f9f9;
+      color: #333;
+      scroll-behavior: smooth;
+    }
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    /* Navbar */
+    .nav {
+      background: #222;
+      color: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    .nav-inner {
+      display: flex;
+      justify-content: space-between;
+      padding: 10px;
+      align-items: center;
+    }
+    .nav a, .nav button {
+      color: #fff;
+      margin: 0 10px;
+      text-decoration: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 1em;
+    }
+    body.light .nav {
+      background: #ddd;
+      color: #000;
+    }
+    body.light .nav a, body.light .nav button {
+      color: #000;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(to right, #00adb5, #393e46);
+      color: #fff;
+      padding: 100px 0;
+      text-align: center;
+    }
+    .hero-content {
+      display: flex;
+      justify-content: center;
+      text-align: center;
+    }
+    .hero-box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 15px;
+    }
+    .hero h1 {
+      font-size: 3em;
+    }
+    .hero-pic {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #fff;
+      box-shadow: 0px 3px 10px rgba(0,0,0,0.25);
+    }
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 10px;
+      justify-content: center;
+    }
+    .hero-buttons .btn {
+      min-width: 150px;
+    }
+
+    /* Sections */
+    section {
+      padding: 60px 0;
+    }
+    h2 {
+      text-align: center;
+      color: #00adb5;
+      margin-bottom: 20px;
+    }
+    p {
+      line-height: 1.6;
+    }
+
+    /* Projects */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #eee;
+      padding: 20px;
+      text-align: center;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+    .card:hover {
+      background: #ddd;
+      transform: translateY(-5px);
+    }
+
+    /* Contact Form */
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+    input, textarea {
+      margin-bottom: 15px;
+      padding: 10px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    .btn {
+      padding: 10px 20px;
+      border: none;
+      background: #00adb5;
+      color: #fff;
+      border-radius: 5px;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #007f88;
+    }
+
+    /* Different colors */
+    .btn.qual { background: #007bff; }
+    .btn.qual:hover { background: #0056b3; }
+
+    .btn.cert { background: #28a745; }
+    .btn.cert:hover { background: #1c7d32; }
+
+    .btn.resume { background: #ffc107; color: #000; }
+    .btn.resume:hover { background: #e0a800; color: #000; }
+
+    .btn.hobby { background: #e83e8c; }
+    .btn.hobby:hover { background: #c2185b; }
+
+    /* Footer */
+    footer {
+      background: #222;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+
+    /* Light Theme */
+    body.light {
+      background: #fff;
+      color: #000;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">My Portfolio</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#qualification">Qualification</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#resume">Resume</a>
+        <a href="#hobbies">Hobbies</a>
+        <a href="#contact">Contact</a>
+        <button id="themeBtn">🌗 Theme</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header id="home" class="hero">
+    <div class="container hero-content">
+      <div class="hero-box">
+        <img src="c:\akash\akash.png.png
+" alt="Akash Raj" class="hero-pic" />
+        <h1>Hi, I'm <span style="color:#ffeb3b;">AKASHRAJ V</span></h1>
+        <p>I build fast and responsive websites.</p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn">💻 View My Work</a>
+          <a href="resume.pdf" class="btn resume" download>📄 Download Resume</a>
+          <a href="#contact" class="btn">🤝 Hire Me</a>
+          <a href="#qualification" class="btn qual">🎓 Qualification</a>
+          <a href="#certificates" class="btn cert">🏅 Certificates</a>
+          <a href="#hobbies" class="btn hobby">🎶 Hobbies</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container">
+      <h2>About Me</h2>
+      <p>
+        Hi! I’m <strong>Akash Raj V</strong>, a passionate Web Developer who loves building modern, 
+        user-friendly, and responsive websites. I enjoy turning complex problems into simple and elegant solutions.
+      </p>
+      <p>
+        I specialize in <strong>HTML, CSS, and JavaScript</strong>, and also work with frameworks like 
+        <strong>React</strong> and <strong>Node.js</strong>. I’m always eager to learn new technologies and improve my skills.
+      </p>
+      <p>
+        So far, I’ve successfully developed <strong>three websites</strong> for different shops and shopping centers, 
+        helping businesses grow their online presence and reach more customers.
+      </p>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <div class="container">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <div class="card">ShopEase</div>
+        <div class="card">FreshMart Online</div>
+        <div class="card">CityStyle Fashion Hub</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Qualification -->
+  <section id="qualification">
+    <div class="container">
+      <h2>🎓 Qualification</h2>
+      <ul>
+        <li>Higher Secondary Education (Class 12)</li>
+        <li>BCA (Bachelor of Computer Applications) (pursuing)</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Certificates -->
+  <section id="certificates">
+    <div class="container">
+      <h2>🏅 Certificates</h2>
+      <ul>
+        <li>Web Development Certification - Coursera</li>
+        <li>HTML — Fundamentals of Web Foundation for Beginners - KT Nest (Knest LMS)</li>
+        <li>Third Prize in the Canva Clash design competition at Lakshmi Bangaru College of Arts & Science for creative poster and branding design</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Resume -->
+  <section id="resume">
+    <div class="container">
+      <h2>📄 Resume</h2>
+      <p>You can download my resume below:</p>
+          </div>
+<div class="container">
+    <h2>📄 Resume</h2>
+    <p>You can view or download my resume below:</p>
+
+    <!-- Resume Image Preview -->
+    <img src="AKASHRAJ RESUME.png" alt="Akash Raj Resume" 
+         style="max-width:100%; border:1px solid #ccc; border-radius:10px; 
+         box-shadow:0 4px 10px rgba(0,0,0,0.2); margin-bottom:20px;" />
+
+    <!-- Resume Download Button -->
+    <a href="AKASHRAJ RESUME.png" download class="btn resume">📄 Download Resume</a>
+  </div>
+  </div>
+  </section>
+   <!-- Hobbies -->
+  <section id="hobbies">
+    <div class="container">
+      <h2>🎶 Hobbies</h2>
+    <ul style="max-width: 600px; margin: auto; font-size: 1.1rem;">
+      <li>🎵 Listening to Music</li>
+      <li>📚 Reading Tech Blogs</li>
+      <li>💻 Coding & Exploring New Tools</li>
+      <li>⚽ Playing Football</li>
+      <li>🎨 Designing and Creativity</li>    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <h2>Contact</h2>
+      <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Your Email" required />
+        <textarea id="msg" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+        <p id="formStatus"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">© <span id="year"></span> akashrajv9@gmail.com</div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    // Theme toggle
+    const themeBtn = document.getElementById('themeBtn');
+    themeBtn.addEventListener('click', () => {
+      document.body.classList.toggle('light');
+    });
+
+    // Footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Contact form demo
+    const form = document.getElementById('contactForm');
+    const formStatus = document.getElementById('formStatus');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      formStatus.textContent = "✅ Message sent (demo only).";
+    });
+  </script>
+</body>
+</html>
+
